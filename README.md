@@ -21,3 +21,7 @@ External badges, statistics cards, generated contribution graphics, and profile 
 ## Author
 
 Created by [Ashish Dubey](https://github.com/codeash007).
+
+## Repository scope
+
+See [CONTENTS.md](CONTENTS.md) for the exact files and external dependencies. This repository is a documentation kit, not an application source repository.
